@@ -1,0 +1,57 @@
+{
+    "dataset_name":  "1N4004 forward measured I-V",
+    "repository_name":  "diode-iv-measurements-main",
+    "publisher":  "Spitzlsperger Technologies GmbH (blueberrye.io)",
+    "repository_attribution":  "diode-iv-measurements-main by Spitzlsperger Technologies GmbH (blueberrye.io); measurement data used under CC BY 4.0",
+    "source_url":  null,
+    "publication_doi":  null,
+    "dataset_filename":  "1n4004_forward.csv",
+    "archive_filename":  null,
+    "archive_sha256":  "CCB094F8133FC572DD363598774AB0827FA561A19FA15F4EDF5EB4D3A56EB7DA",
+    "csv_sha256":  "FA9B50010B3C276AA917238742A2D9D1E02B38139B848358D6FD54EA2F1414B4",
+    "acquired_from":  "Supplied repository archive (not redistributed)",
+    "download_date":  "2026-12-13",
+    "license":  {
+                    "measurement_data":  "CC BY 4.0",
+                    "upstream_measurement_scripts":  "MIT"
+                },
+    "instrument":  "Rohde \u0026 Schwarz NGU411",
+    "device":  {
+                   "device_type":  "1N4004",
+                   "semiconductor_material":  "Si",
+                   "nominal_voltage_v":  400,
+                   "nominal_current_a":  1
+               },
+    "documented_measurement":  {
+                                   "column_names":  [
+                                                        "v_set",
+                                                        "v_meas",
+                                                        "i_meas"
+                                                    ],
+                                   "units":  {
+                                                 "v_set":  "V",
+                                                 "v_meas":  "V",
+                                                 "i_meas":  "A"
+                                             },
+                                   "measured_sweep":  "0 V to approximately 0.815 V",
+                                   "readme_stated_points":  170
+                               },
+    "script_defaults":  {
+                            "settle_seconds":  0.05,
+                            "average_count":  3,
+                            "positive_compliance_amperes":  0.02,
+                            "negative_compliance_amperes":  0.02,
+                            "current_range":  "autorange unless a fixed range is requested"
+                        },
+    "recorded_actual_settings":  null,
+    "temperature_k":  null,
+    "measurement_uncertainty":  null,
+    "known_limitations":  [
+                              "Script defaults and README example settings are not proven to be the settings used for this CSV.",
+                              "The first row is documented as an invalid settling reading.",
+                              "Temperature and measurement uncertainty are not supplied.",
+                              "The high-current plateau may reflect instrument/compliance behavior; its cause is not established."
+                          ],
+    "provenance_status":  "EXPERIMENTAL",
+    "archive_redistributed":  false
+}
